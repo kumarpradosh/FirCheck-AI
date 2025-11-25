@@ -1,0 +1,7 @@
+{
+  "name": "FitCheck AI",
+  "description": "Virtual dressing room powered by Gemini. Upload your photo and a clothing item to visualize how it looks on you.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
